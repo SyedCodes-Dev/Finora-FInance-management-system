@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "908f928d-d975-4f3a-9c96-98b60aa03ddf",
+      "name": "Ahsan",
+      "email": "bsacc66@gmail.com",
+      "password": "a6f84c22f0aa13910b9ef3a5d894ff44:da8926d83d3d545fc4378ed4b893957fc5fe9cff56f94993ae554068bc66129a724c4c9bb7cd773b9eb53f6764d6832a95bf9fb43d4bb503468b600c978359c7",
+      "createdAt": "2026-08-28T05:48:07.817Z",
+      "accounts": [],
+      "transactions": [],
+      "budgets": [],
+      "goals": []
+    }
+  ]
+}

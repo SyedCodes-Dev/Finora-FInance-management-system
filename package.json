@@ -1,0 +1,5 @@
+{
+  "name":"finora-finance-management","private":true,"version":"2.0.0","type":"module",
+  "scripts":{"dev":"vite","server":"node server/index.js","dev:all":"concurrently \"npm run server\" \"npm run dev\"","build":"vite build","preview":"vite preview"},
+  "dependencies":{"@vitejs/plugin-react":"latest","concurrently":"latest","cors":"latest","express":"latest","jsonwebtoken":"latest","lucide-react":"latest","react":"latest","react-dom":"latest","react-router-dom":"latest","vite":"latest"},"devDependencies":{}
+}
